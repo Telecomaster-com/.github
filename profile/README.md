@@ -20,7 +20,7 @@ Eso se aprende practicando. Por eso en clase trabajamos con **los correos, los i
 |---|---|---|
 | 👥 **Todo&nbsp;el&nbsp;equipo** | Quien empieza o la ha probado por su cuenta | Pedir bien, detectar errores y saber qué información no se debe compartir |
 | 🧭 **Dirección** | Quien decide dónde invertir tiempo y dinero | Dónde aporta valor y dónde no, riesgos, costes y normas de uso |
-| 📣 **Marketing&nbsp;y&nbsp;ventas** | Quien escribe, publica y vende | Contenidos con la voz de tu marca, propuestas comerciales y análisis de datos |
+| 📣&nbsp;**Marketing y&nbsp;ventas** | Quien escribe, publica y vende | Contenidos con la voz de tu marca, propuestas comerciales y análisis de datos |
 | ⚙️ **Automatización** | Quien ya la usa y quiere ir más allá | Quitarse tareas repetitivas, con una persona al mando de lo importante |
 
 Trabajamos con **ChatGPT, Claude, Microsoft Copilot y Gemini**. Si tu empresa ya paga alguna, usamos esa.
